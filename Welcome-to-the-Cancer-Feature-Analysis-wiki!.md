@@ -1,4 +1,4 @@
-##  Spheroid analysis
+##  Image segmentation tool
 
 Theses tools allow to measure areas of growing or invading spheroid, in methylcellulose or in a collagen matrix. The second one can also measure the area of fluorescence and non brightfield images. 
 
